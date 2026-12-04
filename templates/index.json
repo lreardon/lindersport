@@ -118,8 +118,8 @@
       "settings": {
         "custom_id": "bags",
         "collection": "accessories",
-        "heading_color": "",
-        "body_color": "",
+        "heading_color": "#FFFFFF",
+        "body_color": "#FFFFFF",
         "ratio": "fullwidth",
         "poster_desktop": "shopify://shop_images/Headers-12-26-3297.jpg",
         "cc_url_desktop": "",
