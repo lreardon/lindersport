@@ -126,6 +126,19 @@
         "poster_mobile": "shopify://shop_images/BagMobile04.png",
         "cc_url_mobile": ""
       }
+    },
+    "category_EfKxgD": {
+      "type": "category",
+      "name": "Category",
+      "settings": {
+        "custom_id": "Outerwear",
+        "collection": "",
+        "heading_color": "",
+        "body_color": "",
+        "ratio": "halfwidth",
+        "cc_url_desktop": "",
+        "cc_url_mobile": ""
+      }
     }
   },
   "order": [
@@ -137,6 +150,7 @@
     "category_zFeLWN",
     "c9930c29-7f97-41c5-b067-31b8aba8663e",
     "fd851d4f-b149-4482-bd0e-afc15ef7c25e",
-    "cc5e670a-4864-480d-9b05-eaeb59756a86"
+    "cc5e670a-4864-480d-9b05-eaeb59756a86",
+    "category_EfKxgD"
   ]
 }
