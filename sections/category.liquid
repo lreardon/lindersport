@@ -16,12 +16,21 @@
     </style>
   {%- endif -%}
 
-  <section class="category category--{{- section.id }} color-ink" {%- if section.settings.custom_id != blank -%} id="{{- section.settings.custom_id -}}"{%- endif -%}>
+  <section
+    class="category category--{{- section.id }} color-ink"
+    {%- if section.settings.custom_id != blank -%}
+      id="{{- section.settings.custom_id -}}"
+    {%- endif -%}
+  >
     {%- if section.settings.collection.featured_image != blank or section.settings.video != blank -%}
       <div class="category__head category__head--{{- section.settings.ratio -}}">
-        <h2 class="h2 category__title">
-          {{- section.settings.collection.title -}}
-        </h2><!-- /.h2 -->
+        {% comment %}
+          Do not display title in code, it will be included in the uploaded image.
+          <h2 class="h2 category__title">
+            {{- section.settings.collection.title -}}
+          </h2>
+        {% endcomment %}
+        <!-- /.h2 -->
 
         <div class="category__media">
           {%- if section.settings.video != blank -%}
@@ -31,8 +40,12 @@
               loop
               preload="metadata"
               crossorigin="anonymous"
-              {%- if section.settings.poster_desktop != blank -%} poster="{{- section.settings.poster_desktop | image_url -}}" {%- endif -%}
-              {%- if section.settings.video_mobile != blank -%} class="small-hide medium-hide" {%- endif -%}
+              {%- if section.settings.poster_desktop != blank -%}
+                poster="{{- section.settings.poster_desktop | image_url -}}"
+              {%- endif -%}
+              {%- if section.settings.video_mobile != blank -%}
+                class="small-hide medium-hide"
+              {%- endif -%}
             >
               {%- for src in section.settings.video.sources -%}
                 <source src="{{- src.url | asset_url -}}" type="{{- src.mime_type -}}">
@@ -56,7 +69,9 @@
                 preload="metadata"
                 crossorigin="anonymous"
                 class="large-up-hide"
-                {%- if section.settings.poster_mobile != blank -%} poster="{{- section.settings.poster_mobile | image_url -}}" {%- endif -%}
+                {%- if section.settings.poster_mobile != blank -%}
+                  poster="{{- section.settings.poster_mobile | image_url -}}"
+                {%- endif -%}
               >
                 {%- for src in section.settings.video_mobile.sources -%}
                   <source src="{{- src.url | asset_url -}}" type="{{- src.mime_type -}}">
@@ -73,43 +88,47 @@
               </video>
             {%- endif -%}
           {%- else -%}
-            {%-
-              liquid
-
+            {%- liquid
               assign image = section.settings.poster_desktop | default: section.settings.collection.featured_image
               assign image_mobile = section.settings.poster_mobile
 
               render 'image', image: image, image_mobile: image_mobile
             -%}
           {%- endif -%}
-        </div><!-- /.category__media -->
-      </div><!-- /.category__head -->
+        </div>
+        <!-- /.category__media -->
+      </div>
+      <!-- /.category__head -->
     {%- endif -%}
 
     {%- if section.settings.collection.products.size > 0 -%}
       <div class="category__body">
-				{% comment %} {%- for sub_category in section.settings. -%} {% endcomment %}
-        {% comment %} {%- for product_item in section.settings.collection.products -%}
+        {% comment %} {%- for sub_category in section.settings. -%} {% endcomment %}
+        {% comment %}
+          {%- for product_item in section.settings.collection.products -%}
+            {%- render 'category-item', product_item: product_item -%}
+          {%- endfor -%}
+        {% endcomment %}
+        {% assign prev_product_id = null %}
+        {% for product_item in section.settings.collection.products %}
+          {% if product_item.id != prev_product_id %}
+            {% if prev_product_id != null %}
+              </div>
+            {% endif %}
+            <div id="{{ product_item.title | handle }}" class="category__subsection">
+          {% endif %}
           {%- render 'category-item', product_item: product_item -%}
-        {%- endfor -%} {% endcomment %}
-				{% assign prev_product_id = nil %}
-				{% for product_item in section.settings.collection.products %}
-					{% if product_item.id != prev_product_id %}
-						{% if prev_product_id != nil %}
-							</div>
-						{% endif %}
-						<div id="{{ product_item.title | handle }}" class="category__subsection">
-					{% endif %}
-					{%- render 'category-item', product_item: product_item -%}
-					{% assign prev_product_id = product_item.id %}
+          {% assign prev_product_id = product_item.id %}
 
-					{% if forloop.last %}
-						</div>
-					{% endif %}
-				{% endfor %}
-      </div><!-- /.category__body -->
+          {% if forloop.last %}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+      <!-- /.category__body -->
     {%- endif -%}
-  </section><!-- /.category -->
+  </section>
+  <!-- /.category -->
 {%- endif -%}
 
 {% schema %}
