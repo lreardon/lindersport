@@ -16,6 +16,20 @@
         "color_secondary": "#efefef"
       }
     },
+    "8837fbff-6831-43dc-843b-6b325d5ea09c": {
+      "type": "category",
+      "settings": {
+        "custom_id": "sweaters",
+        "collection": "sweaters",
+        "heading_color": "#ffffff",
+        "body_color": "#020202",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/Sweaters_ffe9a13d-df23-4327-a794-c63b1c6d6a86.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/SweaterHeader-mobile2.png",
+        "cc_url_mobile": ""
+      }
+    },
     "category_fYprtY": {
       "type": "category",
       "name": "Category",
@@ -28,6 +42,34 @@
         "poster_desktop": "shopify://shop_images/JacketHeader.png",
         "cc_url_desktop": "",
         "poster_mobile": "shopify://shop_images/PantsHeadersquare.png",
+        "cc_url_mobile": ""
+      }
+    },
+    "c9930c29-7f97-41c5-b067-31b8aba8663e": {
+      "type": "category",
+      "settings": {
+        "custom_id": "sweatshirts",
+        "collection": "sweatshirts",
+        "heading_color": "#ffffff",
+        "body_color": "#020202",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/SweatshirtHeader.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/SweatshirtMobile.png",
+        "cc_url_mobile": ""
+      }
+    },
+    "d33e9f1a-006d-4d59-8710-512937f98f35": {
+      "type": "category",
+      "settings": {
+        "custom_id": "rugbys",
+        "collection": "rugbys",
+        "heading_color": "#ffffff",
+        "body_color": "#000000",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/RugbysHeader.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/RugbysMobile.png",
         "cc_url_mobile": ""
       }
     },
@@ -70,48 +112,6 @@
         "poster_desktop": "shopify://shop_images/PantsHeader.png",
         "cc_url_desktop": "",
         "poster_mobile": "shopify://shop_images/PantsMobile.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "d33e9f1a-006d-4d59-8710-512937f98f35": {
-      "type": "category",
-      "settings": {
-        "custom_id": "rugbys",
-        "collection": "rugbys",
-        "heading_color": "#ffffff",
-        "body_color": "#000000",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/RugbysHeader.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/RugbysMobile.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "c9930c29-7f97-41c5-b067-31b8aba8663e": {
-      "type": "category",
-      "settings": {
-        "custom_id": "sweatshirts",
-        "collection": "sweatshirts",
-        "heading_color": "#ffffff",
-        "body_color": "#020202",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/SweatshirtHeader.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/SweatshirtMobile.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "8837fbff-6831-43dc-843b-6b325d5ea09c": {
-      "type": "category",
-      "settings": {
-        "custom_id": "sweaters",
-        "collection": "sweaters",
-        "heading_color": "#ffffff",
-        "body_color": "#020202",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/SweatersHeader01.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/SweaterHeader-mobile2.png",
         "cc_url_mobile": ""
       }
     },
