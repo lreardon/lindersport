@@ -26,10 +26,11 @@
       <div class="category__head category__head--{{- section.settings.ratio -}}">
         {% comment %}
           Do not display title in code, it will be included in the uploaded image.
-           <h2 class="h2 category__title">
-             {{- section.settings.collection.title -}}
-           </h2><!-- /.h2 -->
+          <h2 class="h2 category__title">
+            {{- section.settings.collection.title -}}
+          </h2>
         {% endcomment %}
+        <!-- /.h2 -->
 
         <div class="category__media">
           {%- if section.settings.video != blank -%}
