@@ -16,6 +16,20 @@
         "color_secondary": "#efefef"
       }
     },
+    "8837fbff-6831-43dc-843b-6b325d5ea09c": {
+      "type": "category",
+      "settings": {
+        "custom_id": "sweaters",
+        "collection": "sweaters",
+        "heading_color": "#ffffff",
+        "body_color": "#020202",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/Sweaters_ffe9a13d-df23-4327-a794-c63b1c6d6a86.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/Sweaters_4bc0fc67-898a-4e30-9f5f-f94985022c87.png",
+        "cc_url_mobile": ""
+      }
+    },
     "category_fYprtY": {
       "type": "category",
       "name": "Category",
@@ -25,65 +39,9 @@
         "heading_color": "#000000",
         "body_color": "#000000",
         "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/JacketHeader.png",
+        "poster_desktop": "shopify://shop_images/Outwear.png",
         "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/PantsHeadersquare.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "category_zFeLWN": {
-      "type": "category",
-      "settings": {
-        "custom_id": "tees",
-        "collection": "tees",
-        "heading_color": "#ffffff",
-        "body_color": "#000000",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/TeesHeader.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/TeeMobile.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "fd851d4f-b149-4482-bd0e-afc15ef7c25e": {
-      "type": "category",
-      "settings": {
-        "custom_id": "shirts",
-        "collection": "shirts",
-        "heading_color": "#000000",
-        "body_color": "",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/ShirtHeader4.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/ShirtingMobile_c55296dc-f72d-431d-822d-29ff6d78eedb.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "2338a213-79bc-4fdf-8916-1b0a63ee29f5": {
-      "type": "category",
-      "settings": {
-        "custom_id": "pants",
-        "collection": "pants",
-        "heading_color": "#ffffff",
-        "body_color": "#020202",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/PantsHeader.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/PantsMobile.png",
-        "cc_url_mobile": ""
-      }
-    },
-    "d33e9f1a-006d-4d59-8710-512937f98f35": {
-      "type": "category",
-      "settings": {
-        "custom_id": "rugbys",
-        "collection": "rugbys",
-        "heading_color": "#ffffff",
-        "body_color": "#000000",
-        "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/RugbysHeader.png",
-        "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/RugbysMobile.png",
+        "poster_mobile": "shopify://shop_images/Outerwear.png",
         "cc_url_mobile": ""
       }
     },
@@ -95,23 +53,65 @@
         "heading_color": "#ffffff",
         "body_color": "#020202",
         "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/SweatshirtHeader.png",
+        "poster_desktop": "shopify://shop_images/Sweatshirts.png",
         "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/SweatshirtMobile.png",
+        "poster_mobile": "shopify://shop_images/Sweatshirts_b7865c27-e356-434d-b462-b40d50b756b9.png",
         "cc_url_mobile": ""
       }
     },
-    "8837fbff-6831-43dc-843b-6b325d5ea09c": {
+    "d33e9f1a-006d-4d59-8710-512937f98f35": {
       "type": "category",
       "settings": {
-        "custom_id": "sweaters",
-        "collection": "sweaters",
+        "custom_id": "rugbys",
+        "collection": "rugbys",
+        "heading_color": "#ffffff",
+        "body_color": "#000000",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/Rugbys_c7f60eac-e9a4-49ee-b66a-1464cc704b60.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/Rugbys_b66aa131-9b97-4576-8bc1-5742fb92ed9c.png",
+        "cc_url_mobile": ""
+      }
+    },
+    "category_zFeLWN": {
+      "type": "category",
+      "settings": {
+        "custom_id": "tees",
+        "collection": "tees",
+        "heading_color": "#ffffff",
+        "body_color": "#000000",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/Tees_9675fa6c-1603-42d3-9e51-fd59979bc990.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/Tees_d7f3aa03-e0c3-42a7-bd6a-a20d33ae8a25.png",
+        "cc_url_mobile": ""
+      }
+    },
+    "fd851d4f-b149-4482-bd0e-afc15ef7c25e": {
+      "type": "category",
+      "settings": {
+        "custom_id": "shirts",
+        "collection": "shirts",
+        "heading_color": "#000000",
+        "body_color": "",
+        "ratio": "fullwidth",
+        "poster_desktop": "shopify://shop_images/Shirts_9fa5ac44-ce19-4f41-a5d8-8455d010c6a6.png",
+        "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/Shirts_937eb944-e9c6-4d07-a2da-826602b15ee4.png",
+        "cc_url_mobile": ""
+      }
+    },
+    "2338a213-79bc-4fdf-8916-1b0a63ee29f5": {
+      "type": "category",
+      "settings": {
+        "custom_id": "pants",
+        "collection": "pants",
         "heading_color": "#ffffff",
         "body_color": "#020202",
         "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/SweatersHeader01.png",
+        "poster_desktop": "shopify://shop_images/BottomsText.png",
         "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/SweaterHeader-mobile2.png",
+        "poster_mobile": "shopify://shop_images/Bottoms_e297ac65-3e13-4809-85f7-778868fc88a3.png",
         "cc_url_mobile": ""
       }
     },
@@ -123,8 +123,9 @@
         "heading_color": "#ffffff",
         "body_color": "#020202",
         "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/capsheader.png",
+        "poster_desktop": "shopify://shop_images/Caps_2aaae3e8-07d9-4ba3-b02b-0c649edf0451.png",
         "cc_url_desktop": "",
+        "poster_mobile": "shopify://shop_images/Caps_300dcd04-d4c5-4d64-80ac-3062138bc6fb.png",
         "cc_url_mobile": ""
       }
     },
@@ -136,9 +137,9 @@
         "heading_color": "",
         "body_color": "",
         "ratio": "fullwidth",
-        "poster_desktop": "shopify://shop_images/BagHeader2_d7c7597a-044e-424f-b5d4-87027bf90e26.png",
+        "poster_desktop": "shopify://shop_images/Bag.png",
         "cc_url_desktop": "",
-        "poster_mobile": "shopify://shop_images/BagMobile04.png",
+        "poster_mobile": "shopify://shop_images/Accessories_1af632f1-ef37-4bda-8d7b-9ae5a4abc20b.png",
         "cc_url_mobile": ""
       }
     }
